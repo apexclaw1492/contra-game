@@ -1,0 +1,5 @@
+body {
+    background-color: black; /* Set background color to black */
+    margin: 0; /* Remove default body margins */
+    overflow: hidden; /* Prevent scrolling */
+}
